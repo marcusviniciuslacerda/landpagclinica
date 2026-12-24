@@ -1,7 +1,7 @@
 // =========================================================================
 // CONFIGURAÇÃO RÁPIDA: Troque apenas o número abaixo (55 + DDD + Número)
 // =========================================================================
-const TELEFONE_CLINICA = "5589999999999";
+const TELEFONE_CLINICA = "5589981522953";
 
 document.querySelectorAll(".js-wa-btn").forEach((botao) => {
   botao.addEventListener("click", function (evento) {
@@ -15,7 +15,7 @@ document.querySelectorAll(".js-wa-btn").forEach((botao) => {
     // 2. Monta o link do WhatsApp com a mensagem personalizada de cada botão
     const texto = this.getAttribute("data-msg") || "Olá! Vim pelo site e gostaria de mais informações.";
     const mensagemCodificada = encodeURIComponent(texto);
-    const urlWhatsApp = "https://wa.me" + TELEFONE_CLINICA + "?text=" + mensagemCodificada;
+    const urlWhatsApp = "https://wa.me/" + TELEFONE_CLINICA + "?text=" + mensagemCodificada;
 
     // 3. Abre o WhatsApp em nova aba
     window.open(urlWhatsApp, "_blank");
